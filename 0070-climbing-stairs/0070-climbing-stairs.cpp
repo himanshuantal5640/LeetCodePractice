@@ -1,16 +1,16 @@
 class Solution {
 public:
-    int solve(int n,vector<int>& dp){
-        if(n==0 || n==1){
-            return 1;
-        }
-        if(dp[n] != -1){
-            return dp[n];
-        }
-        return dp[n] = solve(n-1,dp) + solve(n-2,dp);
-    }
     int climbStairs(int n) {
-        vector<int> dp(n+1,-1);
-        return solve(n,dp);
+        if(n <= 2){
+            return n;
+        }
+        int p2 = 1;
+        int p1 = 2;
+        for(int i=3;i<=n;i++){
+            int c = p1+p2;
+            p2 = p1;
+            p1 = c;
+        }
+        return p1;
     }
 };
