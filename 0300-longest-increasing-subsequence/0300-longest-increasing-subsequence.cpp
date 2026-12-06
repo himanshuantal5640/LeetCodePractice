@@ -7,12 +7,11 @@ public:
         if(dp[i][prev+1] != -1){
             return dp[i][prev+1];
         }
-        int notTake = solve(i+1,prev,arr,dp);
-        int take = 0;
+        int len = solve(i+1,prev,arr,dp);
         if(prev == -1 || arr[i] > arr[prev]){
-            take = 1 + solve(i+1,i,arr,dp);
+            len = max(len,1+solve(i+1,i,arr,dp));
         }
-        return dp[i][prev+1] = max(take,notTake);
+        return dp[i][prev+1] = len;
     }
     int lengthOfLIS(vector<int>& nums) {
         int n = nums.size();
