@@ -8,21 +8,13 @@ public:
         int water = 0;
         while(left < right){
             if(height[left] <= height[right]){
-                if(height[left] >= leftMax){
-                    leftMax = height[left];
-                }
-                else{
-                    water += leftMax - height[left];
-                }
+                leftMax = max(leftMax,height[left]);
+                water += leftMax - height[left];
                 left++;
             }
             else{
-                if(height[right] >= rightMax){
-                    rightMax = height[right];
-                }
-                else{
-                    water += rightMax - height[right];
-                }
+                rightMax = max(rightMax,height[right]);
+                water += rightMax - height[right];
                 right--;
             }
         }
