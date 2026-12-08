@@ -201,6 +201,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2161-partition-array-according-to-given-pivot](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
+| [2256-minimum-average-difference](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2304-minimum-path-cost-in-a-grid/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
@@ -1224,6 +1225,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1732-find-the-highest-altitude](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1871-jump-game-vii](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/1871-jump-game-vii/) | Medium |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
+| [2256-minimum-average-difference](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2256-minimum-average-difference/) | Medium |
 | [2574-left-and-right-sum-differences](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2615-sum-of-distances](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2615-sum-of-distances/) | Medium |
 | [2906-construct-product-matrix](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2906-construct-product-matrix/) | Medium |
