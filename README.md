@@ -203,6 +203,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2213-longest-substring-of-one-repeating-character](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2256-minimum-average-difference](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2295-replace-elements-in-an-array](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2304-minimum-path-cost-in-a-grid/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
@@ -680,6 +681,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2149-rearrange-array-elements-by-sign](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2596-check-knight-tour-configuration](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2596-check-knight-tour-configuration/) | Medium |
 | [2751-robot-collisions](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2751-robot-collisions/) | Hard |
@@ -1175,6 +1177,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1980-find-unique-binary-string](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2013-detect-squares](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2013-detect-squares/) | Medium |
 | [2196-create-binary-tree-from-descriptions](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [2514-count-anagrams](https://github.com/himanshuantal5640/LeetCodePractice/tree/main/2514-count-anagrams/) | Hard |
